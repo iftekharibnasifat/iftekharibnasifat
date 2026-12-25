@@ -6,7 +6,7 @@
 ![Projects](https://img.shields.io/badge/projects-50%2B-1f2937?style=flat-square&labelColor=0d1117)
 ![Location](https://img.shields.io/badge/Bangladesh-1f2937?style=flat-square&labelColor=0d1117)
 
-[About](#about) · [Projects](#projects) · [Stack](#tools-i-work-with) · [Connect](#connect)
+[About](#about) · [Projects](#projects) · [Stack](#tools-i-work-with) · [Activity](#activity) · [Connect](#connect)
 
 </div>
 
@@ -403,6 +403,107 @@ Open-source projects that I customized and deployed. Credit for the original wor
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=react,ts,vite,nextjs,nodejs,express,supabase,firebase,vercel,gcp&theme=dark" alt="Tech stack"/>
+
+</div>
+
+## Activity
+
+Live stats from my two GitHub accounts: **iftekharibnasifat** (left) and **zpria** (right).
+
+<div align="center">
+
+### Overview
+
+<img src="https://github-readme-stats.vercel.app/api?username=iftekharibnasifat&show_icons=true&count_private=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0d1117&title_color=e5e7eb&text_color=9ca3af&icon_color=9ca3af" width="49%"/>
+
+<img src="https://streak-stats.demolab.com/?user=iftekharibnasifat&hide_border=true&background=0d1117&stroke=374151&ring=e5e7eb&fire=e5e7eb&currStreakLabel=e5e7eb&sideLabels=9ca3af&currStreakNum=e5e7eb&sideNums=e5e7eb&dates=6b7280" width="49%"/>
+
+### Contribution Snake
+
+<img src="https://raw.githubusercontent.com/iftekharibnasifat/iftekharibnasifat/output/github-snake-dark.svg" width="100%" alt="iftekharibnasifat contribution snake"/>
+
+
+### 3D Contribution Graph
+
+<img src="https://raw.githubusercontent.com/iftekharibnasifat/iftekharibnasifat/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="iftekharibnasifat 3D contribution graph"/>
+
+
+### Featured Repositories
+
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=iftekharibnasifat&repo=AUREXLeather&hide_border=true&bg_color=0d1117&title_color=e5e7eb&text_color=9ca3af&icon_color=9ca3af" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=iftekharibnasifat&repo=softmax-site&hide_border=true&bg_color=0d1117&title_color=e5e7eb&text_color=9ca3af&icon_color=9ca3af" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=iftekharibnasifat&repo=aimealboard&hide_border=true&bg_color=0d1117&title_color=e5e7eb&text_color=9ca3af&icon_color=9ca3af" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=iftekharibnasifat&repo=MY-PORTFOLIO&hide_border=true&bg_color=0d1117&title_color=e5e7eb&text_color=9ca3af&icon_color=9ca3af" width="49%"/>
+
+### Trophies
+
+<img src="https://github-profile-trophy.vercel.app/?username=iftekharibnasifat&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=8" width="100%"/>
+
+
+### Profile Views
+
+<img src="https://komarev.com/ghpvc/?username=iftekharibnasifat&style=flat-square&color=1f2937&label=PROFILE+VIEWS"/>
+
+### Recent Activity
+
+<div align="left">
+
+<!--START_SECTION:activity-->
+1. Waiting for the first activity run
+<!--END_SECTION:activity-->
+
+</div>
+
+<details>
+<summary><b>More stats &nbsp;·&nbsp; languages, profile summary, productive time, contribution graph, metrics, coding time</b></summary>
+
+<br/>
+
+### Languages
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iftekharibnasifat&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=e5e7eb&text_color=9ca3af&icon_color=9ca3af" width="49%"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iftekharibnasifat&theme=github_dark" width="49%"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=iftekharibnasifat&theme=github_dark" width="49%"/>
+
+### Profile Summary
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iftekharibnasifat&theme=github_dark" width="49%"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iftekharibnasifat&theme=github_dark" width="49%"/>
+
+### Productive Time
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=iftekharibnasifat&theme=github_dark&utcOffset=6" width="49%"/>
+
+### Contribution Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=iftekharibnasifat&bg_color=0d1117&color=9ca3af&line=e5e7eb&point=e5e7eb&area=true&hide_border=true" width="100%"/>
+
+
+### Metrics
+
+<img src="https://raw.githubusercontent.com/iftekharibnasifat/iftekharibnasifat/main/metrics/overview.svg" width="49%" alt="iftekharibnasifat overview"/>
+
+<img src="https://raw.githubusercontent.com/iftekharibnasifat/iftekharibnasifat/main/metrics/achievements.svg" width="49%" alt="iftekharibnasifat achievements"/>
+
+<img src="https://raw.githubusercontent.com/iftekharibnasifat/iftekharibnasifat/main/metrics/isocalendar.svg" width="100%" alt="iftekharibnasifat 3D contribution calendar"/>
+
+
+<img src="https://raw.githubusercontent.com/iftekharibnasifat/iftekharibnasifat/main/metrics/languages.svg" width="49%" alt="iftekharibnasifat languages"/>
+
+<img src="https://raw.githubusercontent.com/iftekharibnasifat/iftekharibnasifat/main/metrics/habits.svg" width="49%" alt="iftekharibnasifat habits"/>
+
+### Coding Time (WakaTime, last 7 days)
+
+<!--START_SECTION:waka-->
+```text
+Waiting for the first WakaTime run
+```
+<!--END_SECTION:waka-->
+
+</details>
 
 </div>
 
